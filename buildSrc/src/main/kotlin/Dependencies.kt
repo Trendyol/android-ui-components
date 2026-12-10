@@ -1,10 +1,10 @@
 object Dependencies {
 
-    const val coreKtx = "androidx.core:core-ktx:1.3.2"
-    const val appCompat = "androidx.appcompat:appcompat:1.2.0"
-    const val constraintLayout = "androidx.constraintlayout:constraintlayout:2.0.4"
-    const val recyclerView = "androidx.recyclerview:recyclerview:1.2.0"
+    const val coreKtx = "androidx.core:core-ktx:1.16.0"
+    const val appCompat = "androidx.appcompat:appcompat:1.7.1"
     const val material = "com.google.android.material:material:1.14.0"
+    const val constraintLayout = "androidx.constraintlayout:constraintlayout:2.2.1"
+    const val recyclerView = "androidx.recyclerview:recyclerview:1.3.2"
     const val circleIndicator = "com.github.MertNYuksel:CircleIndicator:2a2e973374"
     const val glide = "com.github.bumptech.glide:glide:4.13.2"
     const val lifecycleExtensions = "androidx.lifecycle:lifecycle-extensions:2.1.0"
