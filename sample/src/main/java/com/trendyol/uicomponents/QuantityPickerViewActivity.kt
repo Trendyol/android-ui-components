@@ -7,7 +7,7 @@ import com.trendyol.uicomponents.databinding.ActivityQuantityPickerViewBinding
 import com.trendyol.uicomponents.quantitypickerview.QuantityPickerView
 import com.trendyol.uicomponents.quantitypickerview.QuantityPickerViewState
 import com.trendyol.uicomponents.quantitypickerview.R as QuantityPickerViewR
-import com.google.android.material.R as MaterialR
+import androidx.appcompat.R as AppCompatR
 
 class QuantityPickerViewActivity : AppCompatActivity() {
 
@@ -28,9 +28,9 @@ class QuantityPickerViewActivity : AppCompatActivity() {
             subtractIconDrawable = drawable(QuantityPickerViewR.drawable.qpv_ic_default_subtract),
             addIconDrawable = drawable(QuantityPickerViewR.drawable.qpv_ic_default_add),
             quantityBackgroundDrawable = drawable(QuantityPickerViewR.drawable.qpv_shape_default_background),
-            textColor = themeColor(MaterialR.attr.colorAccent),
-            progressTintColor = themeColor(MaterialR.attr.colorAccent),
-            quantityTextColor = themeColor(MaterialR.attr.colorPrimary),
+            textColor = themeColor(AppCompatR.attr.colorAccent),
+            progressTintColor = themeColor(AppCompatR.attr.colorAccent),
+            quantityTextColor = themeColor(AppCompatR.attr.colorPrimary),
             buttonHorizontalPadding = asDP(8),
             buttonVerticalPadding = asDP(8),
             progressVerticalPadding = asDP(6),

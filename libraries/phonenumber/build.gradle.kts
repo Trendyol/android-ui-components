@@ -38,6 +38,7 @@ android {
 }
 
 dependencies {
+    implementation(Dependencies.appCompat)
     implementation(Dependencies.coreKtx)
     implementation(Dependencies.material)
 }
